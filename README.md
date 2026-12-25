@@ -99,7 +99,6 @@
 
 <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shafiamanzoor762&theme=aura" alt="Summary Card"/>
 <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shafia-o3&theme=aura" alt="Summary Card"/>
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ashutosh00710&custom_title=This%20is%20a%20title&hide_border=true" alt="Summary Card"/>
 
 ---
 
