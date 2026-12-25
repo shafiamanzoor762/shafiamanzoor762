@@ -99,6 +99,8 @@
 
 <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shafiamanzoor762&theme=aura" alt="Summary Card"/>
 <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shafia-o3&theme=aura" alt="Summary Card"/>
+<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shafia3techsoft&theme=aura" alt="Summary Card"/>
+
 ---
 
 ### 📫 How to Reach Me
