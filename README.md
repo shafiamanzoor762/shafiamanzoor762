@@ -1,4 +1,4 @@
-<img src="https://github.com/shafiamanzoor762/shafiamanzoor762/blob/main/banner.png" alt="banner">
+<img src="https://github.com/shafiamanzoor762/shafiamanzoor762/blob/main/assets/banner.png" alt="banner">
 
 <h2 align="center">Hi👋, I'm Shafia – iOS & Full-Stack Developer from Pakistan 🇵🇰</h2>
 
@@ -18,7 +18,7 @@
       </p>
     </td>
     <td width="40%">
-      <img src="https://github.com/shafiamanzoor762/shafiamanzoor762/blob/main/about.gif" alt="GIF">
+      <img src="https://github.com/shafiamanzoor762/shafiamanzoor762/blob/main/assets/about.gif" alt="GIF">
     </td>
   </tr>
 </table>
@@ -113,4 +113,4 @@
   </a>
 </div>
 
-<img src="https://github.com/shafiamanzoor762/shafiamanzoor762/blob/main/bottom-border.gif" alt="bottom border">
+<img src="https://github.com/shafiamanzoor762/shafiamanzoor762/blob/main/assets/bottom-border.gif" alt="bottom border">
